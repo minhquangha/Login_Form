@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Sad</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="login-form">
+                <h1>Login</h1>
+                <form action="get">
+                    <div><label for="username">Username</label> <input type="text" name="username" /></div>
+                    <div><label for="password">Password</label> <input type="text" name="password" /></div>
+                    <div class="button">
+                        <button class="login">Login</button>
+                        <button class="register">Register</button>
+                    </div>
+                    <a href="/">Quên mật khẩu</a>
+                </form>
+            </div>
+        </div>
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta/dist/vanta.birds.min.js"></script>
+    <script>
+        VANTA.BIRDS({
+            el: '.container',
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.0,
+            minWidth: 200.0,
+            scale: 1.0,
+            scaleMobile: 1.0
+        });
+    </script>
+</html>
